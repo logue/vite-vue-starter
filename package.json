@@ -1,6 +1,6 @@
 {
   "name": "vite-vue-starter",
-  "version": "3.1.2",
+  "version": "3.1.3",
   "private": true,
   "description": "Vue3 TypeScript Starter project for Vite+.",
   "homepage": "https://github.com/logue/vite-vue-starter",
@@ -44,14 +44,14 @@
     "pinia": "^4.1.0",
     "pinia-plugin-persistedstate": "^4.7.1",
     "vue": "^3.5.46",
-    "vue-router": "^5.5.1"
+    "vue-router": "^5.6.0"
   },
   "devDependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
     "@playwright/test": "^1.65.1",
     "@tsconfig/node-lts": "^26.0.1",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitejs/plugin-vue": "^6.0.11",
     "@vitest/coverage-v8": "catalog:",
     "@vue/test-utils": "^2.6.0",
@@ -59,24 +59,25 @@
     "eslint-plugin-playwright": "^2.12.2",
     "eslint-plugin-security": "^4.2.1",
     "jsdom": "^31.0.1",
-    "npm-run-all2": "^9.0.4",
+    "npm-run-all2": "^9.1.0",
+    "oxlint": "^1.96.0",
     "rimraf": "^6.1.4",
-    "rollup-plugin-visualizer": "^7.1.3",
+    "rollup-plugin-visualizer": "^7.3.0",
     "sass-embedded": "^1.108.2",
     "taze": "^21.3.0",
     "typescript": "^7.0.2",
     "vite": "catalog:",
-    "vite-plugin-checker": "^1.0.0",
+    "vite-plugin-checker": "^1.1.0",
     "vite-plugin-vue-devtools": "^8.2.1",
     "vite-plus": "catalog:",
     "vitest": "catalog:",
-    "vize": "^0.785.0"
+    "vize": "^0.821.0"
   },
   "engines": {
     "node": "^22.18.0 || >=24.12.0",
     "pnpm": ">=12.19"
   },
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.25.1",
   "stackblitz": {
     "startCommand": "pnpm run test:run"
   }
