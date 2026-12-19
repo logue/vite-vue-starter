@@ -1,21 +1,21 @@
 <template>
   <div class="item">
     <i>
-      <slot name="icon"></slot>
+      <slot name="icon" />
     </i>
     <div class="details">
       <h3>
-        <slot name="heading"></slot>
+        <slot name="heading" />
       </h3>
-      <slot></slot>
+      <slot />
     </div>
   </div>
 </template>
 
 <style scoped>
 .item {
-  display: flex;
   position: relative;
+  display: flex;
   margin-top: 2rem;
 }
 
@@ -35,9 +35,9 @@ i {
 
 h3 {
   margin-bottom: 0.4rem;
-  color: var(--color-heading);
   font-weight: 500;
   font-size: 1.2rem;
+  color: var(--color-heading);
 }
 
 @media (min-width: 1024px) {
