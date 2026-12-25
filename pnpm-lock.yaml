@@ -298,8 +298,8 @@ snapshots:
 				},
 				"vite": "catalog:",
 				"vite-plugin-checker": {
-					"specifier": "^1.1.0",
-					"version": "1.1.0",
+					"specifier": "^1.2.0",
+					"version": "1.2.0",
 				},
 				"vite-plugin-vue-devtools": {
 					"specifier": "^8.2.1",
@@ -2777,14 +2777,6 @@ snapshots:
 			},
 		},
 
-		"chokidar@6.0.1": {
-			"integrity": "sha512-DdCUGv60+pqzfkIoaZhg1n+tbyRB7BpSoBgcTX0d+rIVjrOqOC0VjBjkqMN207DzuCyzSpKOS4rqNCTS7VMCpA==",
-			"engines": {"node": ">= 20.19.0"},
-			"dependencies": {
-				"readdirp": "5.1.1",
-			},
-		},
-
 		"clickable-path@0.1.1": {
 			"integrity": "sha512-ROn/mdV2pR8WFdpJjFDCSouLRg9myf95xacO1iy8G/AVO/x5y124pjF3EaoWrTBRWC3vh0DPqa/MhKyx3mMeKg==",
 			"engines": {"node": ">=22.1.0"},
@@ -4058,6 +4050,7 @@ snapshots:
 		"readdirp@5.1.1": {
 			"integrity": "sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==",
 			"engines": {"node": ">= 20.19.0"},
+			"optional": true,
 		},
 
 		"regexp-tree@0.1.27": {
@@ -4728,8 +4721,8 @@ snapshots:
 			},
 		},
 
-		"vite-plugin-checker@1.1.0": {
-			"integrity": "sha512-div6bd92uVpoTNUm3WYqlFQnc9MvAX8urim8VYjk14+15wzsefxs3DFO1S2WTlF1Gtg+4IWkfcsbyhqarQsusQ==",
+		"vite-plugin-checker@1.2.0": {
+			"integrity": "sha512-zrdJysXIgvGSOCIPqkrLuTPkj+CbL4pa6xbQG7uwctmr6A1QX5dwWOvJKbs0oghXDtUhGHkk+AVH3Kr5ic3wRg==",
 			"engines": {"node": "^22.22.0 || >=24.11.0"},
 			"peerDependencies": {
 				"@biomejs/biome": {
@@ -4787,7 +4780,6 @@ snapshots:
 			},
 			"dependencies": {
 				"@babel/code-frame": "8.1.8",
-				"chokidar": "6.0.1",
 				"clickable-path": "0.1.1",
 				"picomatch": "4.0.7",
 				"tinyexec": "1.6.0",
