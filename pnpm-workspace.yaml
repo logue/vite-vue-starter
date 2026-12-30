@@ -5,10 +5,9 @@ lockfile:
 # Version selection is delegated to package.json constraints.
 minimumReleaseAge: 0
 
-allowBuilds:
-  '@parcel/watcher': true
-
 permissions:
+  '@parcel/watcher':
+    build: true
   taze:
     skills: true
   vue-router:
